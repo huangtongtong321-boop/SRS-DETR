@@ -87,6 +87,8 @@ Check the original text after the paper is published
 
 Common settings: batch size = 4, workers = 8, learning rate = 1e-4, optimizer = AdamW.
 
+## About More Detailed Information
+For additional information regarding the codebase, experimental datasets, and details of this work, please contact us at 3514085293@qq.com. We are available to address your questions and provide corresponding support.
 
 ## Acknowledgements
 
