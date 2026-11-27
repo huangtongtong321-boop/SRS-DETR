@@ -1,0 +1,20 @@
+num_classes: 1
+image_size: [512, 512]
+backbone_depth: 18
+hidden_dim: 256
+decoder_layers: 3
+num_queries: 300
+num_denoising: 100
+encoder:
+  use_dfc: true
+  use_dmsf: true
+  dfc_groups: 4
+  dfc_stride: 2
+  dfc_multiply_input: true
+  dmsf_gaussian: true
+  dmsf_sigma: 1.0
+  dmsf_fusion: sequence
+loss:
+  use_gwiou: true
+  r: 0.5
+  nwd_constant: 12.8

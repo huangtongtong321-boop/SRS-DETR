@@ -1,0 +1,93 @@
+{
+  "torch": "2.7.1+cu128",
+  "device": "cpu",
+  "checks": [
+    {
+      "name": "dynamic_sampling_coordinate_order",
+      "status": "passed"
+    },
+    {
+      "name": "dfc_odd_and_single_cell_forward_backward",
+      "status": "passed"
+    },
+    {
+      "name": "dmsf_three_scale_gradients_and_rounding",
+      "status": "passed"
+    },
+    {
+      "name": "gwiou_identity_distance_and_finite_gradient",
+      "status": "passed"
+    },
+    {
+      "name": "full_model_eval_512x512",
+      "status": "passed",
+      "parameters": 20430486
+    },
+    {
+      "name": "full_model_eval_608x608",
+      "status": "passed",
+      "parameters": 20430486
+    },
+    {
+      "name": "full_model_eval_640x640",
+      "status": "passed",
+      "parameters": 20430486
+    },
+    {
+      "name": "full_model_eval_160x192",
+      "status": "passed",
+      "parameters": 20430486
+    },
+    {
+      "name": "rsod_four_class_output",
+      "status": "passed"
+    },
+    {
+      "name": "full_graph_loss_aux_dn_and_backward",
+      "status": "passed",
+      "loss_keys": [
+        "loss_vfl",
+        "loss_bbox",
+        "loss_gwiou",
+        "loss_vfl_aux_0",
+        "loss_bbox_aux_0",
+        "loss_gwiou_aux_0",
+        "loss_vfl_aux_1",
+        "loss_bbox_aux_1",
+        "loss_gwiou_aux_1",
+        "loss_vfl_aux_2",
+        "loss_bbox_aux_2",
+        "loss_gwiou_aux_2",
+        "loss_vfl_dn_0",
+        "loss_bbox_dn_0",
+        "loss_gwiou_dn_0",
+        "loss_vfl_dn_1",
+        "loss_bbox_dn_1",
+        "loss_gwiou_dn_1",
+        "loss_vfl_dn_2",
+        "loss_bbox_dn_2",
+        "loss_gwiou_dn_2"
+      ],
+      "verified_sampling_gradients": [
+        "encoder.dfc.attention.offset_net.0.weight",
+        "encoder.dfc.attention.offset_net.0.bias",
+        "encoder.dfc.attention.offset_net.2.weight",
+        "encoder.dmsf.up4.offset.weight",
+        "encoder.dmsf.up4.offset.bias",
+        "encoder.dmsf.up4.scope.weight",
+        "encoder.dmsf.up5.offset.weight",
+        "encoder.dmsf.up5.offset.bias",
+        "encoder.dmsf.up5.scope.weight"
+      ]
+    },
+    {
+      "name": "all_empty_targets",
+      "status": "passed"
+    },
+    {
+      "name": "configuration_variants",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

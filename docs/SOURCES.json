@@ -1,0 +1,147 @@
+{
+  "base_repository": "https://github.com/lyuwenyu/RT-DETR",
+  "commit": "df2a96c8c3a098567a1149bf0248da6efe6d495d",
+  "subdirectory": "rtdetr_pytorch",
+  "retrieved_on": "2026-11-28",
+  "network": "Local proxy http://127.0.0.1:10090, TLS verification enabled",
+  "method": "Reconstruction from manuscript; not original lost source code",
+  "retained_official_files": [
+    {
+      "file": "src/__init__.py",
+      "official_file": "src/__init__.py",
+      "modified": true,
+      "upstream_sha256": "4529bc5708520ed737a5864bd408849e2ab80c3127452ba4dac3c9a12ae4764b"
+    },
+    {
+      "file": "src/core/__init__.py",
+      "official_file": "src/core/__init__.py",
+      "modified": true,
+      "upstream_sha256": "718ccf3a470db0ba17d83ff6d91aaf8ea253d87a0665595529e04d4d3f995238"
+    },
+    {
+      "file": "src/core/yaml_utils.py",
+      "official_file": "src/core/yaml_utils.py",
+      "modified": true,
+      "upstream_sha256": "55e8e7e0ab7d9ded6a09dda4bfc1b8d5aa478c1e20b0eb8c17ae6894eaea91fd"
+    },
+    {
+      "file": "src/misc/__init__.py",
+      "official_file": "src/misc/__init__.py",
+      "modified": true,
+      "upstream_sha256": "298514ef8e80313ab40892f835f1b5c04e1ff673c252cd0b3f14cc33e181f1af"
+    },
+    {
+      "file": "src/misc/dist.py",
+      "official_file": "src/misc/dist.py",
+      "modified": true,
+      "upstream_sha256": "f71d59d62affde32753cb115712716e67be14c8ee21bc28470a09eba1b319e87"
+    },
+    {
+      "file": "src/nn/__init__.py",
+      "official_file": "src/nn/__init__.py",
+      "modified": true,
+      "upstream_sha256": "0a80b95b75f00a5318edf04f41673601e302e924cfc99ad4793f5dbf865aff50"
+    },
+    {
+      "file": "src/nn/backbone/__init__.py",
+      "official_file": "src/nn/backbone/__init__.py",
+      "modified": true,
+      "upstream_sha256": "5eaf612f39b233c91b17aae2f99e325abcd19cc4ec2bf3c8b42f0a807ed130f2"
+    },
+    {
+      "file": "src/nn/backbone/common.py",
+      "official_file": "src/nn/backbone/common.py",
+      "modified": true,
+      "upstream_sha256": "368ec3336a60c0ea8eb8efd74e6ce487e6a66f4af16a7f30eb30bcd285d28e11"
+    },
+    {
+      "file": "src/nn/backbone/presnet.py",
+      "official_file": "src/nn/backbone/presnet.py",
+      "modified": true,
+      "upstream_sha256": "0740bcca672135ab33ac28eacd36c41d1830a620ced5e5f8b08198fdf29e36fd"
+    },
+    {
+      "file": "src/zoo/__init__.py",
+      "official_file": "src/zoo/__init__.py",
+      "modified": true,
+      "upstream_sha256": "7d7d8f19a651c5e7a4efd8852943f3952f36ceef624d77ba02db8820a2324b83"
+    },
+    {
+      "file": "src/zoo/rtdetr/__init__.py",
+      "official_file": "src/zoo/rtdetr/__init__.py",
+      "modified": true,
+      "upstream_sha256": "97904298f96a7e58c82f4a919eaebf15794d60ed4d9adfe105f7bac3fe545e6b"
+    },
+    {
+      "file": "src/zoo/rtdetr/box_ops.py",
+      "official_file": "src/zoo/rtdetr/box_ops.py",
+      "modified": true,
+      "upstream_sha256": "75163217f066c9ded96bd7948cc472345bbc3fd64aff41c92cfa6f352a641142"
+    },
+    {
+      "file": "src/zoo/rtdetr/denoising.py",
+      "official_file": "src/zoo/rtdetr/denoising.py",
+      "modified": true,
+      "upstream_sha256": "cbb5b11ca8de20c3bfcf7e1488ca0962a279d65e4af30bf0633cb2fdb79bc4f0"
+    },
+    {
+      "file": "src/zoo/rtdetr/hybrid_encoder.py",
+      "official_file": "src/zoo/rtdetr/hybrid_encoder.py",
+      "modified": true,
+      "upstream_sha256": "c3b8b01d5559d24137ed70c900d813a898a31b559f42cac2f6e70708fd449663"
+    },
+    {
+      "file": "src/zoo/rtdetr/matcher.py",
+      "official_file": "src/zoo/rtdetr/matcher.py",
+      "modified": true,
+      "upstream_sha256": "7c1295c7d924d7e6addd94f10458587adde21f414df1de2e390854c2469d0135"
+    },
+    {
+      "file": "src/zoo/rtdetr/rtdetr.py",
+      "official_file": "src/zoo/rtdetr/rtdetr.py",
+      "modified": true,
+      "upstream_sha256": "295c2bdca97cc70d641ce0eeaa7b9aca05afded92473f1934a976b9973124790"
+    },
+    {
+      "file": "src/zoo/rtdetr/rtdetr_criterion.py",
+      "official_file": "src/zoo/rtdetr/rtdetr_criterion.py",
+      "modified": true,
+      "upstream_sha256": "27aab07c355579e703b5c5d3dcd84b692d0cbceb44cf457830a6bf77f8097e29"
+    },
+    {
+      "file": "src/zoo/rtdetr/rtdetr_decoder.py",
+      "official_file": "src/zoo/rtdetr/rtdetr_decoder.py",
+      "modified": true,
+      "upstream_sha256": "bbbd8eaf27a1ad278b72a96b75effed5e5005be7a155ba7dbe0a20dc13954009"
+    },
+    {
+      "file": "src/zoo/rtdetr/rtdetr_postprocessor.py",
+      "official_file": "src/zoo/rtdetr/rtdetr_postprocessor.py",
+      "modified": true,
+      "upstream_sha256": "c4806f9c451f2618c6bb48dd58dca6aba111d25d2c9bd22fd01b7948059166c6"
+    },
+    {
+      "file": "src/zoo/rtdetr/utils.py",
+      "official_file": "src/zoo/rtdetr/utils.py",
+      "modified": true,
+      "upstream_sha256": "f3cb65def26ace728b2b142500c50a944453c2d708049c878b6d638ed90331aa"
+    }
+  ],
+  "algorithm_references": [
+    {
+      "url": "https://github.com/LeapLabTHU/DAT/blob/main/models/dat_blocks.py",
+      "fetched_content_sha256": "c4b875ac436af76cc752d67a8c3c246abbd3abae89a9f3ef56c36569a04eb5c0",
+      "role": "Algorithm reference; these reference repositories are not bundled"
+    },
+    {
+      "url": "https://github.com/tiny-smart/dysample/blob/main/dysample.py",
+      "fetched_content_sha256": "c3f8dff42b81ce292c44165b99275d2803af77da6aff2046ee8a1dbcb753f233",
+      "role": "Algorithm reference; these reference repositories are not bundled"
+    },
+    {
+      "url": "https://github.com/mkang315/ASF-YOLO/blob/main/models/common.py",
+      "fetched_content_sha256": "0c45b6b6e2e06fe6b1411be98b24a37553a5f33b9b87d76764f8b2f9ac696f1c",
+      "role": "Algorithm reference; these reference repositories are not bundled"
+    }
+  ]
+}

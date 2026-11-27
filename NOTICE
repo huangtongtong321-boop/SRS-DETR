@@ -1,0 +1,20 @@
+This package contains selected and modified files from RT-DETR by lyuwenyu
+and contributors, under the Apache License 2.0 in docs/licenses/RT-DETR.txt.
+Source: https://github.com/lyuwenyu/RT-DETR
+Pinned commit: df2a96c8c3a098567a1149bf0248da6efe6d495d
+
+The SRS-DETR modules and integration were reconstructed from the supplied
+manuscript. They are not the manuscript authors' lost implementation.
+Modified upstream files are identified in docs/SOURCES.json.
+
+Dynamic upsampling follows the DySample LP / dynamic-scope algorithm:
+Copyright (c) 2023 Wenze Liu, MIT License.
+https://github.com/tiny-smart/dysample
+See docs/licenses/DySample.txt for its license notice.
+
+Additional algorithm references consulted:
+DAT: https://github.com/LeapLabTHU/DAT
+ASF-YOLO: https://github.com/mkang315/ASF-YOLO
+Their reference repositories are not bundled. License texts are retained
+in docs/licenses for attribution of the consulted sources; the original
+DAT and ASF-YOLO model implementations were not copied into this package.
